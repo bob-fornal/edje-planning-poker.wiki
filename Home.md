@@ -2,7 +2,7 @@
 
 ## Concept
 
-### Setup Board
+### Setup Board (Settings)
 
 1. Game Name (i.e. Sprint 12 - Team Squid Squad)
 2. Card Deck (Named image/path ... back of card)
@@ -16,6 +16,19 @@
 
 1. Timer
 2. Cards (Coffee, ?, Fibonacci)
-3. Users and selection (or none)
-4. Average
-5. Weight selections
+3. Delete Estimates
+4. Show
+5. Users and selection (or none) [Name / Story Points
+6. Average
+7. Weight selections
+
+### Options
+
+1. Allow others to "Show Estimates"
+2. Allow others to "Delete Estimates"
+3. Allow others to "Clear Users"
+4. Show Timer
+5. Show User presence
+6. Show Average
+7. Show Median
+
