@@ -2,6 +2,8 @@
 
 ## Concept
 
+Use **WebSockets** to communicate "user" selection and/or board settings update from main account.
+
 ### Setup Board (Settings)
 
 1. Game Name (i.e. Sprint 12 - Team Squid Squad)
@@ -10,7 +12,7 @@
 4. "?" Card
 5. Coffee Card (tired, let's take a break)
 6. Timer Default
-7. Copy link (Users Set Name on First usage)
+7. Copy link (Users Set Name on the First usage)
 
 ### User Display
 
