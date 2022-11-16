@@ -14,6 +14,12 @@ Use **WebSockets** to communicate "user" selection and/or board settings update 
 6. Timer Default
 7. Copy link (Users Set Name on the First usage)
 
+### Deck Options
+
+1. Fibonacci Cards (1, 2, 3, 5, 8, 13)
+2. T-Shirt Sizing (XS, S, M, L, XL, XXL)
+3. Custom Card Deck (comma separated)
+
 ### User Display
 
 1. Timer
